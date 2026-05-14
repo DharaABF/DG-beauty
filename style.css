@@ -1,0 +1,138 @@
+body{
+   margin:0;
+   font-family:Arial;
+   background-color:#fff0f5;
+}
+/* HEADER */
+header{
+   background:linear-gradient(to right, #ff69b4, #d87093);
+   color:white;
+   text-align:center;
+   padding:30px;
+}
+/* MENU */
+nav{
+   background-color:#ffb6c1;
+   text-align:center;
+   padding:15px;
+}
+nav a{
+   color:white;
+   text-decoration:none;
+   margin:15px;
+   padding:10px 15px;
+   border-radius:10px;
+   transition:0.3s;
+}
+nav a:hover{
+   background-color:white;
+   color:#ff69b4;
+}
+/* CONTEÚDO */
+section{
+   display:flex;
+   padding:20px;
+}
+article{
+   width:70%;
+   background:white;
+   padding:20px;
+   border-radius:15px;
+   margin-right:20px;
+   box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+aside{
+   width:30%;
+   background:#ffe4ec;
+   padding:20px;
+   border-radius:15px;
+}
+/* IMAGEM */
+img{
+   border-radius:15px;
+   margin-top:15px;
+   box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+/* FOOTER */
+footer{
+   background:#d87093;
+   color:white;
+   text-align:center;
+   padding:15px;
+   margin-top:20px;
+}
+/* DIVS */
+.caixa-relativa{
+   position:relative;
+   width:280px;
+   height:20px;
+   background:#ffb6c1;
+   margin:30px auto;
+   border-radius:15px;
+   padding:20px;
+   color:rgb(0, 0, 0);
+}
+.caixa-absoluta{
+   position:absolute;
+   top:20px;
+   right:20px;
+   background:#ff1493;
+   padding:10px;
+   border-radius:10px;
+}
+/* FORMULÁRIO */
+input, textarea{
+   width:90%;
+   padding:10px;
+   border-radius:10px;
+   border:1px solid #ccc;
+}
+button{
+   background:#ff69b4;
+   color:white;
+   border:none;
+   padding:10px 20px;
+   border-radius:10px;
+   cursor:pointer;
+}
+button:hover{
+   background:#d87093;
+}
+/* PRODUTOS */
+
+.produto{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.produto h3{
+    color:#d87093;
+}
+
+.produto h4{
+    color:#ff1493;
+}
+
+/* LOGIN FIXO */
+
+.login-fixo{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    background:#ff1493;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.login-fixo:hover{
+    background:#d87093;
+    transform:scale(1.05);
+}
